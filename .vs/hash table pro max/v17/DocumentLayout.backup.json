@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\alqdh\\Desktop\\c\u002B\u002B\\hash table pro max\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9DD87251-A470-466F-A554-765E2187FDB3}|hash table pro max\\hash table pro max.vcxproj|C:\\Users\\alqdh\\Desktop\\c\u002B\u002B\\hash table pro max\\hash table pro max\\hash table pro max.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{9DD87251-A470-466F-A554-765E2187FDB3}|hash table pro max\\hash table pro max.vcxproj|solutionrelative:hash table pro max\\hash table pro max.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "hash table pro max.cpp",
+              "DocumentMoniker": "C:\\Users\\alqdh\\Desktop\\c\u002B\u002B\\hash table pro max\\hash table pro max\\hash table pro max.cpp",
+              "RelativeDocumentMoniker": "hash table pro max\\hash table pro max.cpp",
+              "ToolTip": "C:\\Users\\alqdh\\Desktop\\c\u002B\u002B\\hash table pro max\\hash table pro max\\hash table pro max.cpp",
+              "RelativeToolTip": "hash table pro max\\hash table pro max.cpp",
+              "ViewState": "AgIAALYBAAAAAAAAAAAkwMcBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-10T18:33:19.608Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
